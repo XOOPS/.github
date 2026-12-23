@@ -22,11 +22,11 @@ Though it began as a portal system, XOOPS is primarily used as a Content Managem
 
 Welcome to the XOOPS Ecosystem! In addition to XOOPS CORE repositories here, we have repositories with Modules, Themes, Tutorials, Translations, and Archives:
 
+- **[Modules 27x](https://github.com/XoopsModules27x)**: Modules compatible with [XOOPS 2.7.x series](https://github.com/XOOPS/XoopsCore27).
 - **[Modules 25x](https://github.com/XoopsModules25x)**: Modules compatible with [XOOPS 2.5.x series](https://github.com/XOOPS/XoopsCore25).
 - **[Languages](https://github.com/XoopsLanguages)**: Language files and translations for XOOPS. 
 - **[Documentation](https://github.com/XoopsDocs)**: Tutorials for XOOPS Core and Modules.
 - **[Themes](https://github.com/XoopsThemes)**: Themes for XOOPS.
-- **[Modules 26x](https://github.com/XoopsModules26x)**: Modules for [XOOPS 2.6.0](https://github.com/XOOPS/XoopsCore25) (outdated)
 
 ### Old Modules (feel free to update them for current XOOPS version)
 - **[Module Archive](https://github.com/XoopsModulesArchive)**: Old modules for previous vorsions of XOOPS.
