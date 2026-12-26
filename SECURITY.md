@@ -6,19 +6,27 @@ This documentation provides guidelines and standard procedures regarding maintai
 
 ## Supported Versions
 
-By default, only the latest version built from branch `master` (or `main`) is supported with security updates.
+For XOOPS core, see the policies of
+[XoopsCore27](https://github.com/XOOPS/XoopsCore27/security/policy) and
+[XoopsCore25](https://github.com/XOOPS/XoopsCore25/security/policy), which list the
+supported release lines and their support periods.
+
+For modules, themes and libraries, only the latest release is supported. Please
+upgrade to it before reporting an issue.
 
 
 ## Reporting a Vulnerability
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Instead, please report (suspected) security vulnerabilities to
-**[XOOPS](mailto:security@xoops.org)**. You will receive a response from
+Instead, please report (suspected) security vulnerabilities privately through
+GitHub Security Advisories: open the affected repository's **Security** tab and
+choose **Report a vulnerability**, or go to
+`https://github.com/XOOPS/<repository>/security/advisories/new`. You will receive a response from
 us within 48 hours. If the issue is confirmed, we will release a patch as soon
 as possible depending on complexity, and you'll receive a credit in our changelog.
 
-Please use a descriptive subject line for your report email. After the initial
+Please use a descriptive title for your report. After the initial
 reply to your report, the security team will endeavor to keep you informed of
 the progress being made towards a fix and announcement.
 
